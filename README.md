@@ -12,23 +12,22 @@ olacak bir dijital asistan tasarlamak
 
 
 ## Kritik Eşik (Sözde Kod)
-BAŞLA
-  Kullanıcıdan işlem_seçimi al (1: Selamlama, 2: Toplama, 3: Çıkış)
-  EĞER işlem_seçimi == 1 İSE
-    "Merhaba! Bugün sana nasıl yardımcı olabilirim?" yazdır
-  DEĞİLSE EĞER işlem_seçimi == 2 İSE
-    sayi1 ve sayi2 değerlerini al
-    toplam = sayi1 + sayi2
-    EĞER toplam >= 100 İSE
-      "Kritik eşik (100) aşıldı! Toplam: " + toplam yazdır
-    DEĞİLSE
-      "Toplam: " + toplam yazdır
-    EĞER_SONU
-  DEĞİLSE EĞER işlem_seçimi == 3 İSE
-    "Asistan kapatılıyor, görüşmek üzere!" yazdır
-  DEĞİLSE
-    "Geçersiz seçim! Lütfen 1 ile 3 arasında bir değer girin." yazdır
-  EĞER_SONU
-BİTİR
+* BAŞLA
 
+* Kullanıcıdan işlem seçimi al (1: Selamlama, 2: Toplama, 3: Çıkış)
 
+* Seçim 1 ise "Merhaba! Bugün sana nasıl yardımcı olabilirim?" yazdır
+
+* Seçim 2 ise iki sayı (`sayi1` ve `sayi2`) al ve `toplam = sayi1 + sayi2` olarak hesapla
+
+* EĞER `toplam >= 100` İSE "Kritik eşik (100) aşıldı!" yazdır
+
+* DEĞİLSE "Toplam: " + `toplam` yazdır
+
+* EĞER_SONU
+
+* Seçim 3 ise "Asistan kapatılıyor, görüşmek üzere!" yazdır
+
+* Başka bir değer girildiyse "Geçersiz seçim!" yazdır
+
+* BİTİR
